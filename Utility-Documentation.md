@@ -68,6 +68,22 @@ Parameters:
 - index (string|number): The index of the table.
 - data: The data to set.
 
+### `Document.getExtraProcessorData(processor)`
+
+Parameters:
+- processor (string): The unique identifier the data is stored under.
+
+Returns a data object if found, or `undefined` if no object was found.
+
+### `Document.setExtraProcessorData(processor, data, extend)`
+
+Overwrites or updates data objects defined in a document's `metadata.extra` object.
+
+Parameters:
+- processor (string): The unique identifier the data is stored under.
+- data (object): An object of extra data to set.
+- extend (boolean): If `true`, destructures the new data object into existing data instead of overwriting it. (default `false`)
+
 ### `Document.tables`
 
 An integer-string index of [`Table`](#table-class) objects.
