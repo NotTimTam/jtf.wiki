@@ -1,0 +1,1 @@
+Head over to [Getting Started](https://github.com/NotTimTam/jtf/wiki/Getting-Started) to start using `jtf` in your projects!
