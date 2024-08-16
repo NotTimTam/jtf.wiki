@@ -12,3 +12,6 @@ import JTF from "@nottimtam/jtf";
 
 JTF.parse(myJTFDataString); // Parse JTF data into a usable object.
 ```
+
+## Next Steps
+Check out [Utility Documentation](https://github.com/NotTimTam/jtf/wiki/Utility-Documentation) for a detailed overlook of the `jtf` utilities and their methods.
