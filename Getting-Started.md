@@ -2,7 +2,7 @@ Welcome to the `jtf` documentation!
 
 If you're new to the `jtf` utils, or to the file format itself, this is a great place to start.
 
-**Not in a JavaScript environment?** Existing JTF utilities exist for [other environments](https://github.com/NotTimTam/jtf/wiki/Supported-Environments).
+**Not in a JavaScript environment?** JTF utilities exist for [other environments](https://github.com/NotTimTam/jtf/wiki/Supported-Environments).
 
 ## Installation
 You can install `jtf` through `npm` using `npm i @nottimtam/jtf`
