@@ -27,7 +27,7 @@ Returns an instance of the `Document` class based on the parsed data.
 
 ### `JTF.stringify(document)`
 
-Stringify a [`Document`](#document-class) into a readable object.
+Convert a [`Document`](#document-class) object into a string.
 
 - document ([`Document`](#document-class)): The document to stringify.
 
